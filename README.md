@@ -8,7 +8,7 @@ Un utilitaire simple pour convertir des températures entre Celsius, Fahrenheit 
 python convertisseur.py
 ```
 
-## Fonctionalités
+## Fonctionnalités
 
 - Celsius vers Fahrenheit
 - Fahrenheit vers Celsius
